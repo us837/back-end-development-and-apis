@@ -1,0 +1,13 @@
+{
+  "name": "build-a-prime-number-checker-module",
+  "version": "1.0.0",
+  "description": "A prime number checker module",
+  "main": "index.js",
+  "keywords": [
+    "prime",
+    "math"
+  ],
+  "author": "Ujwal",
+  "license": "ISC",
+  "type": "commonjs"
+}
