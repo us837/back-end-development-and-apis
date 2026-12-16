@@ -18,11 +18,19 @@
     "build-a-web-server": true,
     "learn-nodejs-repl": true,
     "build-a-case-converter": true,
+<<<<<<< HEAD
     "build-a-prime-number-checker-module": true,
     "build-a-file-processor": true,
     "build-a-family-movie-watchlist-api": true,
     "build-a-random-joke-app": true,
     "build-a-personal-profile-app": false,
+=======
+    "build-a-prime-number-checker-module": false,
+    "build-a-file-processor": true,
+    "build-a-family-movie-watchlist-api": true,
+    "build-a-random-joke-app": true,
+    "build-a-personal-profile-app": true,
+>>>>>>> 33153b02235f6a93b65856f1b6ac639e96720618
     "build-a-submission-form": true,
     "build-a-data-sanitizer": true,
     "build-a-weather-service-api": true,
@@ -31,7 +39,7 @@
     "build-a-chat-app": true,
     "build-jwt-protected-routes": true
   },
-  "chat.disableAIFeatures": true,
+  "chat.disableAIFeatures": false,
   "files.autoSave": "off",
   "freecodecamp-courses.autoStart": false,
   "freecodecamp-courses.prepare": "touch $(pwd)/.logs/.freecodecamp-os-lockfile",
@@ -42,7 +50,11 @@
       "open": true,
       "showLoader": true,
       "timeout": 4000,
+<<<<<<< HEAD
       "url": "https://expert-eureka-69vpjvq4x97x3jj6-8080.app.github.dev"
+=======
+      "url": "https://reimagined-space-winner-976xp6rjg7qg27jgx-8080.app.github.dev"
+>>>>>>> 33153b02235f6a93b65856f1b6ac639e96720618
     }
   ],
   "terminal.integrated.defaultProfile.linux": "bash",
